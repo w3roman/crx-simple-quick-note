@@ -4,6 +4,78 @@
   display: none;
 }
 
+/* Notes tabs styling */
+#notes-tabs-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+#notes-tabs {
+  display: flex;
+  gap: 5px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+
+.note-tab {
+  padding: 5px 12px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: move;
+  border-radius: 4px;
+  font-size: 13px;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.note-tab:hover {
+  background: #f0f0f0;
+}
+
+.note-tab.active {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.note-tab.dragging {
+  opacity: 0.5;
+  cursor: grabbing;
+}
+
+.note-tab.drag-over {
+  border-style: dashed;
+  border-width: 2px;
+}
+
+#add-note-button {
+  padding: 5px 12px;
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  min-width: 32px;
+  transition: all 0.2s;
+}
+
+#add-note-button:hover {
+  background: #000;
+  color: #fff;
+}
+
+#delete-note-button {
+  margin-right: 5px;
+}
+
 textarea {
   min-height: 16px;
   min-width: 338px;
@@ -32,7 +104,7 @@ textarea {
 }
 
 #options-link {
-  color: #0b57d0;
+  color: #000;
   margin-right: 1px;
   text-decoration: 0;
 }
@@ -53,13 +125,16 @@ textarea {
   outline: 0;
 }
 
-#side-panel-mode-container {
+#side-panel-mode-container,
+#show-badge-container {
   cursor: pointer;
   display: block;
   float: right;
   margin: 10px 0;
+  clear: right;
 }
 
-#side-panel-mode {
+#side-panel-mode,
+#show-badge {
   vertical-align: middle;
 }

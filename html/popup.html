@@ -7,12 +7,17 @@
   <script src="../js/popup.js"></script>
 </head>
 <body>
+  <div id="notes-tabs-container">
+    <div id="notes-tabs"></div>
+    <button id="add-note-button" title="Add new note">+</button>
+  </div>
   <textarea autofocus></textarea>
   <div id="control-panel-container">
     <output>
       Total number of characters: <span id="total-number-of-characters"></span>
     </output>
     <div id="button-box">
+      <button id="delete-note-button">Delete</button>
       <button id="reset-button">Reset</button>
       <button id="cut-button">Cut</button>
       <button id="copy-button">Copy</button>
@@ -33,6 +38,9 @@
     </fieldset>
     <label id="side-panel-mode-container">
       <input type="checkbox" id="side-panel-mode"> Side panel mode
+    </label>
+    <label id="show-badge-container">
+      <input type="checkbox" id="show-badge"> Show character count badge
     </label>
   </div>
 </body>
